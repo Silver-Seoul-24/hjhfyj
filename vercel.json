@@ -1,0 +1,21 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/client",
+  "rewrites": [
+    {
+      "source": "/api/open/:path*",
+      "destination": "/api/open/:path*"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://wbsrt5vs5jmxxuy6walhn2trsu0inikx.lambda-url.ap-northeast-2.on.aws/api/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "regions": [
+    "icn1"
+  ]
+}
